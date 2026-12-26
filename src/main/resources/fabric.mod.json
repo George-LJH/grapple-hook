@@ -3,22 +3,18 @@
   "id": "grapple-hook",
   "version": "${version}",
   "name": "Grapple Hook",
-  "description": "",
-  "authors": [],
+  "description": "My first Minecraft Mod, Let's you grapple onto walls and blocks via a renamed fishing rod.",
+  "authors": ["George-LJH"],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/grapple-hook/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
       "ci.xyz.s125371.grapple_hook.Main"
     ]
   },
-  "mixins": [
-    "grapple-hook.mixins.json"
-  ],
   "depends": {
-    "minecraft": "~26.2",
+    "minecraft": "26.2",
     "fabric-api": "*"
   }
 }

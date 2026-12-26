@@ -41,3 +41,7 @@ jar {
 		rename { "${it}_${project.name}"}
 	}
 }
+
+tasks.withType(JavaExec).configureEach {
+	standardInput = System.in
+}
