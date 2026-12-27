@@ -1,3 +1,4 @@
+
 # Grapple Hook
 This is my first mod, and since I'm new to Java, this took longer than I expected.
 # How it works
@@ -13,5 +14,5 @@ Install the JAR file from the release, and drag it into the mods folder in Minec
 # How to use it
 Simply rename a fishing rod to `Grapple Hook` and right click once on the block you want to be launched to, then right click it again.
 # Video
-![Grapple Hook Demo](./Screen%20recording%202026-12-26%208.19.22%20PM.gif)
+[Screen recording 2026-12-26 8.19.22 PM.webm](https://github.com/user-attachments/assets/acfe6334-bdda-41bd-a686-a1555975a91b)
 
