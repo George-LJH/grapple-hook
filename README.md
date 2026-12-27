@@ -12,3 +12,6 @@ After launching, there is a 1.5 seconds cooldown, and the rod takes 2 points of 
 Install the JAR file from the release, and drag it into the mods folder in Minecraft.
 # How to use it
 Simply rename a fishing rod to `Grapple Hook` and right click once on the block you want to be launched to, then right click it again.
+# Video
+![Grapple Hook Demo](./Screen%20recording%202026-12-26%208.19.22%20PM.gif)
+
